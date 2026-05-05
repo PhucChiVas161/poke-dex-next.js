@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import { formatMetricValue, formatPokemonId, formatWeight, getTypeStyles, type PokemonDetailData } from "@/lib/pokemon";
 import { PokemonStatBars } from "@/components/pokemon-stat-bars";
@@ -30,7 +32,7 @@ export function PokemonDetail({
     totalStatsLabel,
 }: PokemonDetailProps) {
     return (
-        <div className="grid gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
+        <div className="grid gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] animate-scale-in">
             <section className="overflow-hidden rounded-4xl border border-white/10 bg-slate-900/80 p-6 shadow-2xl shadow-slate-950/20 backdrop-blur-sm sm:p-8">
                 <div className="flex items-center justify-between gap-3">
                     <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-slate-300">
@@ -48,7 +50,7 @@ export function PokemonDetail({
                     </div>
                 </div>
 
-                <div className="mt-8 flex items-center justify-center rounded-[1.75rem] bg-[radial-gradient(circle_at_top,rgba(14,165,233,0.18),transparent_60%)] px-4 py-8">
+                <div className="mt-8 flex items-center justify-center rounded-[1.75rem] bg-[radial-gradient(circle_at_top,rgba(14,165,233,0.18),transparent_60%)] px-4 py-8 animate-fade-up delay-150">
                     {pokemon.imageUrl ? (
                         <Image
                             src={pokemon.imageUrl}
@@ -65,7 +67,7 @@ export function PokemonDetail({
                     )}
                 </div>
 
-                <div className="mt-8 space-y-5">
+                <div className="mt-8 space-y-5 animate-fade-up delay-300">
                     <div className="space-y-1">
                         <h2 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
                             {pokemon.displayName}
@@ -106,7 +108,7 @@ export function PokemonDetail({
                         </span>
                     </div>
 
-                    <div className="mt-6">
+                    <div className="mt-6 animate-slide-left delay-150">
                         <PokemonStatBars stats={pokemon.stats} />
                     </div>
                 </div>

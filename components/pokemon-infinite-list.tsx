@@ -155,7 +155,7 @@ export function PokemonInfiniteList({
                     {hasMore ? (
                         <div
                             ref={sentinelRef}
-                            className="flex min-h-16 items-center justify-center rounded-2xl border border-dashed border-white/10 bg-white/5 px-4 py-4"
+                            className="flex min-h-16 items-center justify-center rounded-2xl border border-dashed border-white/10 bg-white/5 px-4 py-4 animate-fade-up"
                         >
                             {errorMessage ? (
                                 <div className="flex flex-col items-center gap-3">

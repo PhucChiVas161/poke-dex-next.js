@@ -36,7 +36,7 @@ export function LocaleSwitcher({ locale, label, switchToEnglish, switchToVietnam
             <button
                 type="button"
                 onClick={() => switchLocale("vi")}
-                className={`rounded-full px-3 py-1 transition ${
+                className={`rounded-full px-3 py-1 transition-smooth ${
                     locale === "vi" ? "bg-white text-slate-950" : "hover:bg-white/10"
                 }`}
             >
@@ -45,7 +45,7 @@ export function LocaleSwitcher({ locale, label, switchToEnglish, switchToVietnam
             <button
                 type="button"
                 onClick={() => switchLocale("en")}
-                className={`rounded-full px-3 py-1 transition ${
+                className={`rounded-full px-3 py-1 transition-smooth ${
                     locale === "en" ? "bg-white text-slate-950" : "hover:bg-white/10"
                 }`}
             >

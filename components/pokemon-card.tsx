@@ -2,20 +2,23 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import type { CSSProperties } from "react";
 import { formatPokemonId, getTypeStyles, type PokemonCardData } from "@/lib/pokemon";
 
 interface PokemonCardProps {
     pokemon: PokemonCardData;
     href: string;
+    style?: CSSProperties;
 }
 
-export function PokemonCard({ pokemon, href }: PokemonCardProps) {
+export function PokemonCard({ pokemon, href, style }: PokemonCardProps) {
     const primaryType = pokemon.types[0] ?? "normal";
 
     return (
         <Link
             href={href}
-            className="group relative overflow-hidden rounded-3xl border border-white/10 bg-slate-900/75 p-4 shadow-xl shadow-slate-950/20 transition duration-300 hover:-translate-y-1 hover:border-sky-400/30 hover:bg-slate-900/90"
+            style={style}
+            className="group relative overflow-hidden rounded-3xl border border-white/10 bg-slate-900/75 p-4 shadow-xl shadow-slate-950/20 transition duration-300 hover:-translate-y-1 hover:border-sky-400/30 hover:bg-slate-900/90 animate-fade-up transition-smooth"
         >
             <div
                 className={`absolute inset-x-0 top-0 h-1 bg-linear-to-r ${

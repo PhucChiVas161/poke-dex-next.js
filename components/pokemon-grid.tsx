@@ -18,8 +18,13 @@ export function PokemonGrid({ pokemon, title, description, basePath }: PokemonGr
 
     return (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {pokemon.map((item) => (
-                <PokemonCard key={item.name} pokemon={item} href={`${basePath}/pokemon/${item.name}`} />
+            {pokemon.map((item, idx) => (
+                <PokemonCard
+                    key={item.name}
+                    pokemon={item}
+                    href={`${basePath}/pokemon/${item.name}`}
+                    style={{ animationDelay: `${idx * 90}ms` }}
+                />
             ))}
         </div>
     );

@@ -4,7 +4,7 @@ export function PokemonGridSkeleton() {
             {Array.from({ length: 8 }).map((_, index) => (
                 <div
                     key={index}
-                    className="animate-pulse overflow-hidden rounded-3xl border border-white/10 bg-slate-900/75 p-4"
+                    className="overflow-hidden rounded-3xl border border-white/10 bg-slate-900/75 p-4 animate-shimmer animate-fade-up"
                 >
                     <div className="flex items-center justify-between gap-3">
                         <div className="h-6 w-20 rounded-full bg-white/10" />
@@ -27,7 +27,7 @@ export function PokemonGridSkeleton() {
 export function PokemonDetailSkeleton() {
     return (
         <div className="grid gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
-            <div className="animate-pulse rounded-4xl border border-white/10 bg-slate-900/80 p-6 sm:p-8">
+            <div className="rounded-4xl border border-white/10 bg-slate-900/80 p-6 sm:p-8 animate-shimmer animate-fade-up">
                 <div className="flex items-center justify-between">
                     <div className="h-6 w-20 rounded-full bg-white/10" />
                     <div className="h-6 w-40 rounded-full bg-white/10" />
@@ -59,7 +59,7 @@ export function PokemonDetailSkeleton() {
                         ))}
                     </div>
                 </div>
-                <div className="animate-pulse rounded-4xl border border-white/10 bg-slate-900/80 p-6 sm:p-8">
+                <div className="rounded-4xl border border-white/10 bg-slate-900/80 p-6 sm:p-8 animate-shimmer animate-fade-up">
                     <div className="h-7 w-32 rounded-full bg-white/10" />
                     <div className="mt-5 flex gap-2">
                         <div className="h-10 w-20 rounded-full bg-white/10" />
